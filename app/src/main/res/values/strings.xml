@@ -1,0 +1,32 @@
+<resources>
+    <string name="app_name">Blox Surfers</string>
+    <string name="home_play_cta">JOUER</string>
+    <string name="home_shop_cta">BOUTIQUE</string>
+    <string name="home_bonuses_title">Bonus en piste</string>
+    <string name="home_best_score">Record</string>
+    <string name="home_coins_label">Pièces</string>
+    <string name="home_equipped_skin">Skin équipé</string>
+    <string name="shop_title">Boutique Blox</string>
+    <string name="shop_equipped">ÉQUIPÉ</string>
+    <string name="shop_equip">ÉQUIPER</string>
+    <string name="shop_buy">ACHETER</string>
+    <string name="shop_insufficient_coins">Il te manque %1$d pièces !</string>
+    <string name="shop_purchased_toast">%1$s débloqué et équipé !</string>
+    <string name="game_pause">Pause</string>
+    <string name="game_resume">Reprendre</string>
+    <string name="game_restart">Rejouer</string>
+    <string name="game_quit">Accueil</string>
+    <string name="game_over_title">CRASH !</string>
+    <string name="game_new_record">NOUVEAU RECORD !</string>
+    <string name="game_score_label">Score</string>
+    <string name="game_coins_earned">Pièces gagnées</string>
+    <string name="bonus_magnet">Aimant</string>
+    <string name="bonus_jetpack">Jetpack 5s</string>
+    <string name="bonus_multiplier">Score x2</string>
+    <string name="controls_hint">Glisse ← → ↑ ↓ pour esquiver, sauter ou rouler</string>
+    <string name="cd_back">Retour</string>
+    <string name="cd_pause">Mettre en pause</string>
+    <string name="cd_coin">Pièce d\'or</string>
+    <string name="cd_trophy">Trophée record</string>
+    <string name="cd_hero_bg">Décor métro cyber</string>
+</resources>
